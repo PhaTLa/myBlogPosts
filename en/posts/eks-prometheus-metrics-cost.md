@@ -1,6 +1,6 @@
 +++
 date = '2026-12-08T00:00:00+07:00'
-draft = true
+draft = false
 title = 'I Cut My EKS Metrics Bill, Then Needed the Data'
 description = "How I reduced the cost of Prometheus on EKS, lost the history I later needed, and the calculation I would do first next time."
 author = 'Phạm Tùng Lâm'

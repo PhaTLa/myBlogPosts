@@ -1,6 +1,6 @@
 +++
 date = '2026-12-08T00:00:00+07:00'
-draft = true
+draft = false
 title = 'Cắt metrics trên EKS: tiền thì giảm, đến lúc cần dữ liệu cũ thì không còn'
 description = "Chuyện mình cắt giảm chi phí Prometheus trên EKS, sau đó mất luôn phần dữ liệu cũ cần dùng, và cách mình sẽ tính toán nếu được làm lại."
 author = 'Phạm Tùng Lâm'
